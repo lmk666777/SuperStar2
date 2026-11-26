@@ -38,7 +38,7 @@ jobs:
           TIKU_MODEL: ${{ secrets.TIKU_MODEL }}
           NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
         run: |
-                    cat > config.ini <<EOF
+          cat > config.ini <<EOF
           [tiku]
           provider=AI
           endpoint=$TIKU_ENDPOINT
